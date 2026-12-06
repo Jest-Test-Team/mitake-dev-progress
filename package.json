@@ -61,6 +61,6 @@
 		"valibot": "^1.4.2",
 		"@babel/core": "^7.29.6",
 		"glob": "^14.0.2",
-		"cross-spawn": "^7.1.0"
+		"cross-spawn": "^7.1.1"
 	}
 }
